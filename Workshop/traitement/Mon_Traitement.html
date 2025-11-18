@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Traitement</title>
+</head>
+
+<body>
+    <header>
+        <div class="entete">
+            <img src="../images/Logo_PillCraft.svg" alt="logo de PillCraft">
+            <h1>Mon Traitement</h1>
+        </div>
+    </header>
+    <main>
+        <div class="container1">
+
+            <div class="traitement">
+                <div class="matin">
+                    <input type="checkbox" class="checkbox">
+                    <label for="checkbox">J'ai pris ce :</label><br>
+
+                    <label for="pill">Matin</label><br>
+
+                    <input id="pill" placeholder="Médicament" type="text">
+
+                    <button id="add" onclick="addPill()">Ajouter</button>
+
+                    <ul id="list"></ul>
+                </div>
+
+                <div class="midi">
+
+                    <input type="checkbox" class="checkbox">
+                    <label for="checkbox2">J'ai pris ce :</label><br>
+
+                    <label for="med">Midi</label><br>
+
+                    <input id="med" placeholder="Médicament" type="text">
+
+                    <button id="aj" onclick="addPill2()">Ajouter</button>
+
+                    <ul id="lis"></ul>
+                </div>
+
+                <div class="soir">
+
+                    <input type="checkbox" class="checkbox">
+                    <label for="checkbox3">J'ai pris ce :</label><br>
+
+                    <label for="medi">Soir</label><br>
+
+                    <input id="medi" placeholder="Médicament" type="text">
+
+                    <button id="ajout" onclick="addPill3()">Ajouter</button>
+
+                    <ul id="liste"></ul>
+                </div>
+            </div>
+        </div>
+
+        
+ <button onclick="telechargerPage()" download>Télécharger la page</button>
+        
+
+    </main>
+    <footer>
+
+    </footer>
+        <script defer src="default.js"></script>
+</body>
+
+</html>

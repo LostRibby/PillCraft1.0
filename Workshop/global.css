@@ -1,0 +1,133 @@
+*, ::before, ::after{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+background-image: url(images/hal-gatewood-iPl3q-gEGzY-unsplash.jpg) ;
+width: auto;
+font-family: Poppins, sans serif;
+height : 100vh;
+display: flex;
+flex-direction: column;
+
+}
+header{
+    background-color: #040F0F;
+    height : 20%; 
+    display: flex;
+    justify-content: center;
+}
+header .logo{
+    width : 100px; 
+    height : 250px;
+
+}
+
+h1{
+    font-size:60px; 
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 5%;
+    color : #a1567c;
+}
+
+
+.résaux {
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer img{
+    width : 100px;
+}
+.contenu-footer{
+    width:100%; 
+    margin: 1% 0;
+    font-size: 20px;
+}
+button{
+    width : 200px;
+    height :50px; 
+    border-radius: 15px;
+    border: 1px solid black;
+background: #272757;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+margin : 5px; 
+    
+}
+a{
+    text-decoration: none;
+    color : #FDF7FA; 
+    font-weight: bold; 
+    font-size: 20px;
+    display:flex; 
+    
+}
+li{
+    list-style-type: none;
+}
+
+.left{
+     margin-top: 0;
+    width: 90%;
+    margin-bottom: 8%;
+}
+.right{
+    background: #FDF7FA;
+    height: 100%;
+    width : 100%;  
+}
+
+.presentation p , .pourquoi p{
+   
+    width:50% ;
+ font-size: 25px;
+ background-color: #a1567c;
+ border-radius: 15px;
+ padding: 15px; 
+ opacity: 0.9;
+}
+.presentation h2, .pourquoi h2{
+
+    color:#333;
+}
+main{
+.accueil{
+       display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 10px; 
+    gap: 3px;
+    background: transparent;
+    padding: 10px;
+    height : 100%;
+    
+}
+.services{
+    width : 20%;  
+    background: #FDF7FA;
+    padding: 10px;
+    justify-self: end;
+    margin : auto; 
+    display: flex;
+    align-self: center;
+}}
+
+footer{
+     height : auto; 
+     font-size: 22px;
+     background: #d389ae; 
+     opacity : 0.8; 
+        color: white;
+        text-align: center;
+        
+        padding: 15px;
+}
+.presentation, .pourquoi {
+    margin : 3% 8%;
+}

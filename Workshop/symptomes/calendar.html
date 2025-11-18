@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../symptomes/stylesheet.css">
+    
+    <title>Document</title>
+</head>
+<body>
+  <h1>Mes Symptomes</h1>
+  
+  <div id="nav">
+  <button onclick="prevMonth()">◀ Mois pécédent</button>
+  <span id="current-month"></span>
+  <button onclick="nextMonth()">Mois suivant ▶</button>
+  </div>
+
+ <div id="weekdays">
+    <div>Lun</div>
+    <div>Mar</div>
+    <div>Mer</div>
+    <div>Jeu</div>
+    <div>Ven</div>
+    <div>Sam</div>
+    <div>Dim</div>
+ </div>
+
+  <div id="calendar"></div>
+
+
+
+<div id="event-viewer">
+
+  <h3>Événement</h3>
+
+  <p id="event-viewer-date"></p>
+  <p id="event-viewer-title"></p>
+
+  <button id="delete-Btn">Effacer</button>
+
+  <button onclick="closeEventViewer()">fermer</button>
+</div>
+
+
+  <div id="event-form">
+    <h2>Ajouter un évènement</h2>
+    <input type="date" id="event-date">
+    <input type="text" id="event-title" placeholder="Nom de l'évènement">
+    <button onclick="addEvent()">Ajouter</button>
+  </div>
+  <script src="../symptomes/calendar.js"></script>
+</body>
+</html>

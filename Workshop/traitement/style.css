@@ -1,0 +1,115 @@
+*{
+    padding : 0;
+    margin: 0 ; 
+    box-sizing: border-box;
+    font-family:cursive;
+}
+body{ 
+    display: flex; 
+    justify-content: center;
+    align-items : center; 
+    height : 100vh;
+    background-color: #a8dcd9;
+   flex-direction: column;
+}
+header{
+    background-color: #040f0f;
+    color:#ffffff; 
+    width: 100%;
+      margin-top : 0;
+    padding-top: 0;
+    position: absolute; 
+    top:0px; 
+   img{
+    width:20%;
+   }
+   
+   .entete{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+ 
+   }
+   h1{
+    display: flex; 
+    justify-content: center;
+
+   }
+} 
+
+.container1{
+    background-color: #fdf7fa;
+    padding : 5%;
+    border-radius: 15px;
+  
+}
+
+.traitement{ 
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2%;
+    justify-items: center;
+}
+.matin, .midi, .soir{
+   text-align: center;
+   padding : 20px; 
+   background-color: #e2a3c7;
+   box-shadow: 0 0 10px #040f0f; 
+   border-radius: 15px;
+   width : 80%;
+   height: auto;
+}
+label { 
+    font-weight: bold;
+    font-size: 20px;
+}
+input{ 
+    width: 80%;
+    border: 1px solid #ddd; 
+    border-radius : 4px;
+    padding: 2%; 
+    margin-bottom: 2px;
+}
+
+ul{
+    list-style: none;
+    padding: 0; 
+}
+
+li{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding :10% 0; 
+    border-bottom: 1px solid #ddd;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+
+
+
+#add, #aj, #ajout{
+    padding : 2%;
+    border : none; 
+    background-color: #040f0f;
+    color: white; 
+    cursor: pointer; 
+    border-radius: 4px;
+}    
+
+.delete-btn{
+    padding : 2%;
+    border : none;
+    background-color: rgb(179, 37, 37);
+    color: white; 
+    cursor: pointer; 
+    border-radius: 4px;
+}
+
+.checkbox {
+    width : 20px;
+    height : 20px;
+
+}
